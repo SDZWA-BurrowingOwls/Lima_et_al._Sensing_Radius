@@ -1,5 +1,5 @@
 #The following code outlines steps taken in "A generalizable method for measuring sensing radius of autonomous recording units 
-#to enhance inferences from passive acoustic monitoring in biodiversity conservation" from [    ] et al.
+#to enhance inferences from passive acoustic monitoring in biodiversity conservation" from Lima et al.
 #If using data from the publication, skip to the second half of section two
 
 #Load necessary packages
